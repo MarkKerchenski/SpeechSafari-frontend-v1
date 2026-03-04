@@ -1,0 +1,77 @@
+import { useState } from "react";
+import { MultipleChoiceEngine } from "./core/MultipleChoiceEngine";
+import { game1Questions } from "./core/questions_game1";
+
+export default function Game1() {
+  const [feedback, setFeedback] = useState(null);
+    new MultipleChoiceEngine({
+      gameId: "game1",
+      questions: game1Questions
+    })
+  );
+
+  const [question, setQuestion] = useState(
+    engine.getCurrentQuestion()
+  );
+
+  const handleAnswer = async (answer) => {
+  const result = engine.submitAnswer(answer);
+  setFeedback(result.correct ? "Correct!" : "Try Again");
+
+  if (engine.isComplete()) {
+    const sessionData = engine.endSession();
+
+    try {
+      await fetch("http://localhost:5000/api/session", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(sessionData)
+      });
+    } catch (err) {
+      console.log("Backend not running yet.");
+    }
+
+    alert("Session complete!");
+  } else {
+    setTimeout(() => {
+      setQuestion(engine.getCurrentQuestion());
+      setFeedback(null);
+    }, 800);
+  }
+};
+
+  return (
+  <div style={{ maxWidth: "500px", margin: "40px auto", fontFamily: "Arial" }}>
+    <h2>{question.prompt}</h2>
+{feedback && (
+  <p style={{ marginTop: "10px", fontWeight: "bold" }}>
+    {feedback}
+  </p>
+)}
+
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        gap: "12px",
+        marginTop: "20px"
+      }}
+    >
+      {question.options.map((option) => (
+        <button
+          key={option}
+          onClick={() => handleAnswer(option)}
+          style={{
+            padding: "12px",
+            fontSize: "16px",
+            borderRadius: "8px",
+            border: "1px solid #ccc",
+            cursor: "pointer"
+          }}
+        >
+          {option}
+        </button>
+      ))}
+    </div>
+  </div>
+);

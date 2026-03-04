@@ -1,0 +1,15 @@
+/* Unique Style for Lilypad River Win */
+#win-overlay {
+    background: rgba(10, 50, 10, 0.9) !important; /* Dark Jungle Green */
+    border: 6px solid #7cfc00 !important; /* Overwrites the global blue border */
+    box-shadow: 0 0 30px rgba(124, 252, 0, 0.4);
+}
+
+
+#win-overlay h1 {
+    font-family: 'Comic Sans MS', cursive; /* Or any fun jungle font */
+    color: #00ff88 !important;
+    text-shadow: 0 0 20px #00ff88;
+}
+
+/* You can even add a background image of a jungle here! */

@@ -1,0 +1,31 @@
+# This is your word bank! You can use this to do whatever you want in Lilypad River, as long as it has 4 possible answers! :) 
+
+# The format needs to be specifically written like this: 
+# QUESTION,CORRECT ANSWER,WRONG ANSWER,WRONG ANSWER,WRONG ANSWER
+# EXAMPLES:
+# Which of these is a fruit?,banana,car,book,house
+# Which of these is an animal?,dog,apple,chair,table
+# Which of these is a color?,blue,fork,spoon,knife
+# Which of these is a food?,salad,tree,flower,boat
+# Which of these is a number?,seven,cat,pen,shoe
+# (All questions are invisible to the player, but must be included and allow for easy revisions. ♥ )
+# please DO NOT add any spaces after the commas, it will break the code!!
+
+# ^^ These comments, using #, are invisible to the program. 
+# You can add in your own notes if you want, or set up preloaded questions and then use # to toggle them on or off.
+
+# If you only want THREE OPTIONS, then only add THREE options! :)
+# If you only want TWO OPTIONS, then only add TWO options! :D
+# FOUR is the MAXIMUM number of options! 
+
+# LILYPAD RIVER QUESTION & ANSWER LIST:
+
+
+Question Number 1,correct1,wrong1,wrong1,wrong1
+Question Number 2,correct2,wrong2
+Question Number 3,correct3,wrong3,wrong3
+Question Number 4,correct4,wrong4,wrong4,wrong4
+
+
+
+

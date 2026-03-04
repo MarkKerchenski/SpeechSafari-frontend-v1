@@ -1,0 +1,15 @@
+/* Jungle Flash - Wooded Theme */
+#loading-screen {
+    background: #2e1a05 !important; /* Deep Wood Brown */
+}
+
+#loading-screen h2 {
+    font-family: 'Courier New', monospace;
+    color: #7cfc00 !important; /* Grass Green */
+    text-shadow: 2px 2px 5px #000;
+}
+
+#loading-screen .spinner {
+    border: 5px solid #4b3621; /* Dark Bark Brown */
+    border-top: 5px solid #7cfc00; /* Grass Green highlight */
+}

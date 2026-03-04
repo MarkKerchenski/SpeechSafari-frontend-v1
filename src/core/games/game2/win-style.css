@@ -1,0 +1,18 @@
+/* Jungle Flash - Win Screen */
+#win-overlay {
+    background: rgba(46, 26, 5, 0.95) !important; /* Brown overlay */
+    border: 6px solid #7cfc00 !important; /* Overwrites the global blue border */
+    box-shadow: 0 0 30px rgba(124, 252, 0, 0.4);
+}
+
+#win-overlay h1 {
+    color: #7cfc00 !important;
+    font-family: 'Courier New', monospace;
+    text-shadow: 3px 3px 0px #000;
+}
+
+/* Optional: Match the Next Level button to the theme */
+#win-overlay button {
+    border-color: #7cfc00 !important;
+    color: #7cfc00 !important;
+}

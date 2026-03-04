@@ -1,0 +1,16 @@
+imageFile,correctWord,wrongWord1,wrongWord2
+
+bear.png,Bear,Pear
+whale.png,Whale
+dog.png,Dog,Log
+cat.png,Cat
+cow.png,Cow,How,Now
+lion.png,Lion,Dog,Cat
+
+
+
+
+# Make sure the images have the correct name and are loaded into the images folder
+# No, the order of the images does not matter.
+# Flashcards will follow the order listed in this document.
+# CORRECT USAGE: imageFile,correctWord,wrongWord1,wrongWord2 (DO NOT REMOVE THIS LINE FROM THE TOP OF THIS PAGE! THANK YOU!)

@@ -1,0 +1,16 @@
+/* Unique Style for Lilypad River Loading Screen */
+#loading-screen {
+    background: #0a320a !important; /* That same Dark Jungle Green */
+}
+
+#loading-screen h2 {
+    font-family: 'Comic Sans MS', cursive; 
+    color: #00ff88 !important;
+    text-shadow: 0 0 15px #00ff88;
+}
+
+/* Let's make the spinner match the theme too! */
+#loading-screen .spinner {
+    border: 5px solid #052005; /* Darker green base */
+    border-top: 5px solid #00ff88; /* Bright mint spinning part */
+}
