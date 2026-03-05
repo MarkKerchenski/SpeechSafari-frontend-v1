@@ -1,21 +1,15 @@
-import { useState } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Game1 from "./Game1";
 import Admin from "./Admin";
 
 function App() {
-  const [view, setView] = useState("game");
-
   return (
-    <div style={{ padding: "20px", fontFamily: "Arial" }}>
-      <button onClick={() => setView("game")}>Game</button>
-      <button onClick={() => setView("admin")} style={{ marginLeft: "10px" }}>
-        Admin
-      </button>
-
-      <h1>Speech Safari</h1>
-
-      {view === "game" ? <Game1 /> : <Admin />}
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Game1 />} />
+        <Route path="/admin" element={<Admin />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
